@@ -2,7 +2,7 @@
 
 An interactive, visually engaging timeline showcasing Intel's journey through innovation and environmental responsibility, from its founding in 1968 to its ambitious sustainability goals for the future.
 
-![Intel Sustainability Timeline](img/intelbanner.png)
+![Intel Sustainability Timeline](img/intelbanner.avif)
 
 ## 🌟 Overview
 
@@ -53,16 +53,16 @@ XENSITE/
 ├── README.md               # Project documentation
 └── img/                    # Image assets
     ├── intel-header-logo.svg    # Intel logo
-    ├── intelbanner.png          # Hero background image
-    ├── ai0.png                  # 1968 - Intel Founded
-    ├── ai1.png                  # 1971 - First Microprocessor
-    ├── ai2.png                  # 1978 - 8086 Processor
-    ├── ai3.png                  # 1985 - 386 Processor
-    ├── ai4.png                  # 2006 - Peak GHG Emissions
-    ├── ai5.png                  # 2020 - RISE Strategy
-    ├── ai7.png                  # 2022 - Net-Zero By 2040
-    ├── ai8.png                  # 2023 - Renewable Electricity
-    └── ai9.png                  # 2024 - Sustainability Summit
+    ├── intelbanner.avif          # Hero background image
+    ├── ai0.avif                  # 1968 - Intel Founded
+    ├── ai1.avif                  # 1971 - First Microprocessor
+    ├── ai2.avif                  # 1978 - 8086 Processor
+    ├── ai3.avif                  # 1985 - 386 Processor
+    ├── ai4.avif                  # 2006 - Peak GHG Emissions
+    ├── ai5.avif                  # 2020 - RISE Strategy
+    ├── ai7.avif                  # 2022 - Net-Zero By 2040
+    ├── ai8.avif                  # 2023 - Renewable Electricity
+    └── ai9.avif                  # 2024 - Sustainability Summit
 ```
 
 ## 🚀 Getting Started

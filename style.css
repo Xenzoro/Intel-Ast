@@ -33,7 +33,7 @@ ul {
   overflow: hidden;
   /* Background image with blur and overlay */
   background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-              url('img/intelbanner.png') center/cover no-repeat;
+              url('img/intelbanner.avif') center/cover no-repeat;
 }
 
 /* Hero content container */
